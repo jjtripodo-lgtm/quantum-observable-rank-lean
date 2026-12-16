@@ -24,3 +24,6 @@ lake env python3 replay_dag.py
 The dependency manifest records the pinned revisions. The verified route is the direct Lean source replay in the Lake dependency environment, using `--trust=0 -DwarningAsError=true`, not the default `lake build` target. The parallel driver writes temporary replay outputs in a sibling `dag` directory; use a unique parent for a clean replay. The repository also includes the original serial `replay_rank_closure.sh`.
 
 The Lean code is available under [Apache-2.0](LICENSE). The preprint's licence is separate. This is a source verification artifact, not a claim of external peer review, independent registry acceptance, or full formalization of the manuscript.
+
+## Companion artifact: Theorem A
+The proof for the separate [noiseless-code arity paper](https://hexagonmath.org/2612.01361v1) is in [`theorem-a/`](theorem-a/), with its own dependency manifest, replay instructions and axiom report.

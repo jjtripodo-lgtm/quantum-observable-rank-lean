@@ -134,7 +134,7 @@ theorem card_good_frames_lower {K ι D : Type*} [Field K] [Fintype K]
     exact (Nat.mul_le_mul hl.1 hl.2).trans_eq (by ring)
   rw [Nat.card_congr e,Nat.card_congr eg,Nat.card_congr
     (Equiv.subtypePiEquivPi (p:=P)),Nat.card_pi,Nat.card_pi]
-  refine (Finset.prod_le_prod (fun _ _ => Nat.zero_le _) (fun i _ => hb i)).trans_eq ?_
+  refine (Finset.prod_le_prod (s := Finset.univ) (fun i _ => hb i)).trans_eq ?_
   rw [Finset.prod_mul_distrib, Finset.prod_const,Finset.card_univ]
 
 /-- Finite-field raw split-frame theorem: under the numerical POVM

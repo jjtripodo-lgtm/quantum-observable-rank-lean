@@ -153,7 +153,7 @@ theorem card_block_rank_profile_le {K ι : Type*} [Field K] [Fintype K] [Fintype
   rw [Nat.card_congr (Equiv.subtypePiEquivPi (p:=fun i (M : U i →ₗ[K] U i) => finrank K M.range=l i)),
     Nat.card_pi]
   have h (i : ι) := card_rank_maps_le (V:=U i) (W:=U i) hq (l i) (by have := hl i; omega)
-  refine (Finset.prod_le_prod (fun i _ => Nat.zero_le _) (fun i _ => h i)).trans_eq ?_
+  refine (Finset.prod_le_prod (s := Finset.univ) (fun i _ => h i)).trans_eq ?_
   rw [Finset.prod_mul_distrib,Finset.prod_const,Finset.card_univ, Finset.prod_pow_eq_pow_sum]
   congr 1
   simp only [two_mul]

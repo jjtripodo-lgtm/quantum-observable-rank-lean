@@ -64,7 +64,10 @@ theorem choi_rank_le_of_kraus {m d b : ℕ} (K : Fin m → Matrix (Fin b) (Fin d
     rw [choiOf_krausMap]
     ext p q
     rw [Matrix.mul_apply]
-    simp only [Matrix.conjTranspose_apply, F, star_star]
+    refine Finset.sum_congr rfl (fun j _ => ?_)
+    change K j p.1 p.2 * star (K j q.1 q.2) =
+      star (star (K j p.1 p.2)) * star (K j q.1 q.2)
+    rw [star_star]
   rw [h,Matrix.rank_conjTranspose_mul_self]
   simpa only [Fintype.card_fin] using F.rank_le_card_height
 

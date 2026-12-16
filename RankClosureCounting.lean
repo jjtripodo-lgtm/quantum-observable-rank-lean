@@ -1,4 +1,5 @@
 module
+public import Mathlib.FieldTheory.Finiteness
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.Ring
 public import Mathlib.Algebra.BigOperators.Field

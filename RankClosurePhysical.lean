@@ -22,7 +22,7 @@ theorem decomposition_annihilates_frame_kernel {n r : Type*} [Fintype n] [Fintyp
     (ha : 0 < a) (hb : 0 < b) (hX : X.PosSemidef) (hY : Y.PosSemidef)
     (hXY : a • X + b • Y = Kᴴ*K) {v : n → ℂ} (hv : K *ᵥ v = 0) :
     X *ᵥ v = 0 := by
-  apply (hX.dotProduct_mulVec_zero_iff v).1
+  apply hX.dotProduct_mulVec_zero_iff.mp
   have heq := congrArg (fun M : Matrix n n ℂ => star v ⬝ᵥ (M *ᵥ v)) hXY
   simp only [add_mulVec, smul_mulVec, dotProduct_add, dotProduct_smul,
     ← mulVec_mulVec, hv, mulVec_zero, dotProduct_zero] at heq

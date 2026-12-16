@@ -63,7 +63,8 @@ theorem choi_rank_le_of_kraus {m d b : ℕ} (K : Fin m → Matrix (Fin b) (Fin d
   have h : choiOf (krausMap K)=Fᴴ*F := by
     rw [choiOf_krausMap]
     ext p q
-    simp [F,Matrix.conjTranspose_apply,Matrix.mul_apply]
+    rw [Matrix.mul_apply]
+    simp only [Matrix.conjTranspose_apply, F, star_star]
   rw [h,Matrix.rank_conjTranspose_mul_self]
   simpa only [Fintype.card_fin] using F.rank_le_card_height
 

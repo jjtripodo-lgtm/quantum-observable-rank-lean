@@ -1,8 +1,11 @@
-import RankClosureFlagClassification
+module
+public import RankClosureFlagClassification
+
+@[expose] public section
 
 /-! Finite Choi isomorphism using genuine complex-linear matrix maps.
 Complete positivity quantifies over every finite ancilla, not over a Choi proxy. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Matrix
 open scoped BigOperators Matrix ComplexOrder

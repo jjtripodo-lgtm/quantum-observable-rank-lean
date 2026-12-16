@@ -1,8 +1,11 @@
-import RankClosureFlagMixed
+module
+public import RankClosureFlagMixed
+
+@[expose] public section
 
 /-! Numerical rank classification, in both directions, of actual PSD Choi
 blocks of a finite quantum instrument with flagged heterogeneous outputs. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Matrix LinearMap Module
 open scoped Matrix ComplexOrder BigOperators

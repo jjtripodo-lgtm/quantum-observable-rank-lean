@@ -1,9 +1,12 @@
-import RankClosureFlagPerturbation
-import Mathlib.LinearAlgebra.Dimension.Free
+module
+public import RankClosureFlagPerturbation
+public import Mathlib.LinearAlgebra.Dimension.Free
+
+@[expose] public section
 
 /-! The genuine mixed quantum/scalar obstruction. A vector at a different
 tag cannot have all its output coordinates in a scalar tag's support. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Matrix LinearMap Module
 open scoped Matrix ComplexOrder BigOperators

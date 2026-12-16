@@ -1,7 +1,10 @@
-import RankClosureFlagChoi
+module
+public import RankClosureFlagChoi
+
+@[expose] public section
 
 /-! Converse extremality of the full Choi set by common PSD perturbation. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Matrix
 open scoped Matrix ComplexOrder BigOperators

@@ -1,8 +1,11 @@
-import RankClosureFlagIncidence
-import RankClosureCoordinate
+module
+public import RankClosureFlagIncidence
+public import RankClosureCoordinate
+
+@[expose] public section
 
 /-! Flagged synthesis matrices, integral witnesses for repeated coefficients. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Module LinearMap Matrix
 open scoped BigOperators Matrix

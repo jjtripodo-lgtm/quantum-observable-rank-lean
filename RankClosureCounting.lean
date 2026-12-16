@@ -1,16 +1,19 @@
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Algebra.Ring.GeomSum
-import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.LinearAlgebra.Dimension.RankNullity
-import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
+module
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Algebra.Ring.GeomSum
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Dimension.RankNullity
+public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
+
+@[expose] public section
 
 /-! Exact finite-field counting in the elementary proof of the rank theorem.
 Counts are literal cardinalities of spaces of matrices. -/
 
-set_option warningAsError true
+
 
 namespace RankClosure
 open Module LinearMap Matrix

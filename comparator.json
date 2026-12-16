@@ -1,0 +1,1 @@
+{"challenge_module":"Challenge","solution_module":"Solution","theorem_names":["RankPaper.extreme_povm_rank_profile_iff","RankPaper.extreme_instrument_minimal_kraus_rank_profile_iff"],"permitted_axioms":["propext","Quot.sound","Classical.choice"]}

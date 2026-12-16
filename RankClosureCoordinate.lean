@@ -1,10 +1,13 @@
-import RankClosureSplitExistence
-import Mathlib.Algebra.Field.ZMod
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Data.Nat.Prime.Infinite
+module
+public import RankClosureSplitExistence
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Nat.Prime.Infinite
+
+@[expose] public section
 
 /-! Polynomial synthesis coordinates and modular integral witnesses. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Module LinearMap Matrix
 open scoped BigOperators Matrix

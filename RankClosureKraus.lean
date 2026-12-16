@@ -1,7 +1,10 @@
-import RankClosureChoiMap
+module
+public import RankClosureChoiMap
+
+@[expose] public section
 
 /-! Finite Kraus/Choi correspondence, proved against actual matrix amplifications. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Matrix
 open scoped BigOperators Matrix ComplexOrder

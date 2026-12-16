@@ -1,8 +1,11 @@
-import RankClosureBlockIncidence
+module
+public import RankClosureBlockIncidence
+
+@[expose] public section
 
 /-! Actual finite-field simultaneous frame existence, using a projectivized
 global count rather than a hypothesis that the desired frames exist. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Module LinearMap Matrix
 open scoped BigOperators Matrix

@@ -1,8 +1,11 @@
-import RankClosureMinimalGram
+module
+public import RankClosureMinimalGram
+
+@[expose] public section
 
 /-! Converse of physical extremality: a separating family is necessary,
 not merely sufficient.  All perturbations use a single real step size. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Matrix
 open scoped Matrix ComplexOrder BigOperators

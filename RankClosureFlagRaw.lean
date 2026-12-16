@@ -1,9 +1,12 @@
-import RankClosureRealization
-import RankClosureFlagCoordinates
+module
+public import RankClosureRealization
+public import RankClosureFlagCoordinates
+
+@[expose] public section
 
 /-! Specialization of polarized, shared-coefficient products to a physical
 complex array with a sufficiently large joint stack for normalization. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Module Matrix Polynomial
 open RankClosure.Univariate

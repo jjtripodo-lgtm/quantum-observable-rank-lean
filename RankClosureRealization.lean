@@ -1,10 +1,13 @@
-import RankClosureCoordinate
-import RankClosurePhysical
-import RankClosureUnivariate
+module
+public import RankClosureCoordinate
+public import RankClosurePhysical
+public import RankClosureUnivariate
+
+@[expose] public section
 
 /-! Unconditional complex Hermitian POVM realization of every numerical
 admissible rank profile, including zero-rank tags. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Module Matrix Polynomial
 open RankClosure.Univariate

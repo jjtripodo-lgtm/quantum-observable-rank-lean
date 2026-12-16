@@ -1,0 +1,47 @@
+version: v0.4
+project:
+  name: "The rank problem for extreme complex quantum observables and flagged instruments"
+  description: >-
+    For finite complex POVMs in positive dimension d, a profile of nonnegative
+    effect ranks occurs at an extreme point exactly when the total is at least d,
+    each distinct pair sums to at most d and the sum of squares is at most d squared.
+    For extreme jointly trace-preserving completely positive instruments with
+    positive output dimensions b_i, minimal Kraus ranks r_i occur exactly when
+    sum b_i r_i is at least d, sum r_i squared is at most d squared, and
+    r_i is at most b_i times (d minus r_j) for distinct i,j with b_j equal to one.
+    These are the existence equivalences of Theorem 1 and Corollary 2.
+  authors: ["John Tripodo"]
+  responsible_maintainers: ["John Tripodo"]
+  license: Apache-2.0
+classification:
+  arxiv: [quant-ph, math.FA]
+  msc2020: ["81P15", "81P45"]
+sources:
+  - title: "The rank problem for extreme complex quantum observables and flagged instruments"
+    type: original-proof
+    relationship: other
+    authors: ["John Tripodo"]
+    url: "https://hexagonmath.org/2612.01360v1"
+    note: "Substantive Lean development accompanying the manuscript. Comparison excludes probability, witness sizes and running time."
+  - title: "Reduction and extremality of finite observables"
+    type: paper
+    relationship: background
+    authors: ["Heinz-Jürgen Schmidt"]
+    url: "https://arxiv.org/abs/1903.12000"
+    note: "Section 7.1 poses the rank problem."
+  - title: "Effective methods for constructing extreme quantum observables"
+    type: paper
+    relationship: background
+    authors: ["Erkka Haapasalo", "Juha-Pekka Pellonpää"]
+    url: "https://doi.org/10.1088/1751-8121/ab8d52"
+    note: "Construction methods and low-dimensional cases."
+automation:
+  methods:
+    - method: agent
+      tool_setup: "OpenAI ChatGPT and Codex assisted with research, proof writing, checking and preparation of the Lean comparison."
+  notes: "John Tripodo directed the research and selected questions."
+review:
+  status: agent-reviewed
+  notes: >-
+    AI-assisted source review and internal checks of the earlier Lean development.
+    This module port requires a fresh check. No human peer review or priority determination is claimed.

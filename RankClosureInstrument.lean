@@ -1,8 +1,11 @@
-import RankClosureKraus
+module
+public import RankClosureKraus
+
+@[expose] public section
 
 /-! Operational terminal theorem: actual complex-linear CP matrix maps at each
 flag, with one common trace-preservation law and minimal Kraus cardinalities. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Matrix Set
 open scoped BigOperators Matrix ComplexOrder

@@ -1,0 +1,20 @@
+name = "quantum_rank"
+version = "1.0.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "RankProof"
+roots = ["RankClosureClassification","RankClosureRealization","RankClosureCoordinate","RankClosureSplitExistence","RankClosureBlockIncidence","RankClosureIncidence","RankClosureArithmetic","RankClosureCounting","RankClosurePhysical","RankClosureUnivariate","RankClosurePerturbation","RankClosureMinimalGram","RankClosureInstrument","RankClosureKraus","RankClosureChoiMap","RankClosureFlagClassification","RankClosureFlagMixed","RankClosureFlagPerturbation","RankClosureFlagChoi","RankClosureFlagRaw","RankClosureFlagCoordinates","RankClosureFlagIncidence"]
+moreLeanArgs = ["--trust=0", "-DElab.async=false"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+moreLeanArgs = ["--trust=0", "-DElab.async=false"]

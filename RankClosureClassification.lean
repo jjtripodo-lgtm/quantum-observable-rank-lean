@@ -1,9 +1,12 @@
-import RankClosureRealization
-import RankClosurePerturbation
+module
+public import RankClosureRealization
+public import RankClosurePerturbation
+
+@[expose] public section
 
 /-! Exact numerical classification of the ranks of finite-outcome extreme
 complex POVMs, including zero effects. Not the quantum-instrument theorem. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Matrix LinearMap Module
 open scoped Matrix ComplexOrder BigOperators

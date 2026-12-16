@@ -1,12 +1,15 @@
-import Mathlib.Analysis.Matrix.Order
-import Mathlib.Analysis.Convex.Extreme
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.Tactic.Linarith
+module
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.Analysis.Convex.Extreme
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-! Actual complex-matrix half of the support-extremality criterion.
 This file does not construct a raw frame from its numerical rank profile. -/
 
-set_option warningAsError true
+
 
 namespace RankClosure
 open Matrix

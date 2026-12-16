@@ -1,12 +1,15 @@
-import RankClosureArithmetic
-import RankClosureCounting
-import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.LinearAlgebra.Dimension.RankNullity
-import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
+module
+public import RankClosureArithmetic
+public import RankClosureCounting
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Dimension.RankNullity
+public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
+
+@[expose] public section
 
 /-! Exact, single common-frame pushforwards for coefficient relations. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Module LinearMap Matrix
 open scoped BigOperators Matrix

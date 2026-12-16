@@ -1,9 +1,12 @@
-import RankClosureSplitExistence
+module
+public import RankClosureSplitExistence
+
+@[expose] public section
 
 /-! Finite-field separation for actual repeated coefficient blocks in flagged
 quantum outputs.  State space is the product over slots (i,t); the set of
 relations is only over tags i, not independent variables for each t. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Module LinearMap Matrix
 open scoped BigOperators Matrix

@@ -1,9 +1,12 @@
-import RankClosureFlagRaw
-import RankClosurePerturbation
+module
+public import RankClosureFlagRaw
+public import RankClosurePerturbation
+
+@[expose] public section
 
 /-! The actual normalized PSD Choi slice, partial trace over *output*, and full
 convex extremality for complex, heterogeneous finite quantum output spaces. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Matrix
 open scoped Matrix ComplexOrder BigOperators

@@ -1,6 +1,9 @@
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Data.Complex.Basic
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+module
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Data.Complex.Basic
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+
+@[expose] public section
 
 namespace RankClosure.Univariate
 

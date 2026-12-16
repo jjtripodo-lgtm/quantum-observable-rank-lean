@@ -1,7 +1,10 @@
-import RankClosureIncidence
+module
+public import RankClosureIncidence
+
+@[expose] public section
 
 /-! Finite-field incidence for literal blocks, rather than assumed coefficient ranks. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Module LinearMap Matrix
 open scoped BigOperators Matrix

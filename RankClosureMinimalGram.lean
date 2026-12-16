@@ -1,8 +1,11 @@
-import RankClosurePhysical
-import Mathlib.LinearAlgebra.Dimension.Free
+module
+public import RankClosurePhysical
+public import Mathlib.LinearAlgebra.Dimension.Free
+
+@[expose] public section
 
 /-! Minimal-row Gram factorization, retaining the true numerical rank. -/
-set_option warningAsError true
+
 namespace RankClosure
 open Matrix LinearMap Module
 open scoped Matrix ComplexOrder BigOperators
